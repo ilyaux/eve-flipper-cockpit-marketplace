@@ -1,0 +1,47 @@
+{
+  "kind": "eve-flipper-workspace",
+  "version": 1,
+  "exportedAt": "2026-05-16T00:00:00Z",
+  "app": "eve-flipper",
+  "cockpit": {
+    "version": 1,
+    "name": "Ledger Auditor Setup",
+    "density": "comfortable",
+    "startupTab": "last",
+    "layoutLocked": false,
+    "adaptiveEnabled": true,
+    "contextHintsEnabled": true,
+    "dismissedAdaptiveSuggestions": [],
+    "favoriteTemplates": ["template-ledger-auditor"],
+    "roleBindings": {},
+    "mainTabOrder": ["station", "radius", "region", "contracts", "industry", "route", "demand"],
+    "hiddenMainTabs": ["demand"],
+    "quickActions": ["history", "itemIntel", "ledger", "commandPalette"],
+    "tabLayouts": {
+      "radius": { "density": "comfortable", "columnPreset": "accounting", "filterPreset": "manual", "hiddenPanels": [] },
+      "region": { "density": "comfortable", "columnPreset": "accounting", "filterPreset": "manual", "hiddenPanels": [] },
+      "contracts": { "density": "inherit", "columnPreset": "auto", "filterPreset": "manual", "hiddenPanels": [] },
+      "route": { "density": "inherit", "columnPreset": "auto", "filterPreset": "manual", "hiddenPanels": [] },
+      "station": { "density": "comfortable", "columnPreset": "accounting", "filterPreset": "manual", "hiddenPanels": [] },
+      "industry": { "density": "inherit", "columnPreset": "auto", "filterPreset": "manual", "hiddenPanels": [] },
+      "demand": { "density": "inherit", "columnPreset": "auto", "filterPreset": "manual", "hiddenPanels": [] }
+    },
+    "hiddenPanels": {
+      "advancedFilters": false,
+      "stationAiAssistant": true,
+      "helpButtons": false,
+      "quickActions": false,
+      "statusBar": false,
+      "tabActionBars": false
+    }
+  },
+  "scanParams": {
+    "split_trade_fees": true,
+    "avg_price_period": 30,
+    "require_history": true
+  },
+  "privacy": {
+    "includesPrivateFields": false,
+    "excluded": ["ESI tokens", "session cookies", "wallet history", "orders/assets", "journal trades", "private local database", "webhook keys"]
+  }
+}

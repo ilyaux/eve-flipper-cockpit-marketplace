@@ -1,0 +1,21 @@
+{
+  "kind": "eve-flipper-cockpit-ideas",
+  "version": 1,
+  "updatedAt": "2026-05-16T00:00:00Z",
+  "ideas": [
+    {
+      "id": "keepstar-diagnostic-workspace",
+      "source": "Discord",
+      "status": "idea",
+      "title": "Private Keepstar diagnostic workspace",
+      "summary": "Regional Trade layout for showing rejected/negative rows and ESI/private-structure visibility diagnostics."
+    },
+    {
+      "id": "new-player-station-coach",
+      "source": "Discord",
+      "status": "idea",
+      "title": "New player station trading coach",
+      "summary": "Low-capital UI with conservative filters, fee warnings and Mission Control prompts."
+    }
+  ]
+}

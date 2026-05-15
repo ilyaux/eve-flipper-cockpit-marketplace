@@ -1,0 +1,49 @@
+{
+  "kind": "eve-flipper-workspace",
+  "version": 1,
+  "exportedAt": "2026-05-16T00:00:00Z",
+  "app": "eve-flipper",
+  "cockpit": {
+    "version": 1,
+    "name": "Industry Reaction Builder",
+    "density": "compact",
+    "startupTab": "industry",
+    "layoutLocked": false,
+    "adaptiveEnabled": true,
+    "contextHintsEnabled": true,
+    "dismissedAdaptiveSuggestions": [],
+    "favoriteTemplates": ["template-reaction-builder"],
+    "roleBindings": {},
+    "mainTabOrder": ["industry", "station", "radius", "region", "route", "contracts", "demand"],
+    "hiddenMainTabs": [],
+    "quickActions": ["history", "itemIntel", "missionControl", "ledger", "commandPalette"],
+    "tabLayouts": {
+      "radius": { "density": "inherit", "columnPreset": "auto", "filterPreset": "manual", "hiddenPanels": [] },
+      "region": { "density": "inherit", "columnPreset": "auto", "filterPreset": "manual", "hiddenPanels": [] },
+      "contracts": { "density": "inherit", "columnPreset": "auto", "filterPreset": "manual", "hiddenPanels": [] },
+      "route": { "density": "inherit", "columnPreset": "auto", "filterPreset": "manual", "hiddenPanels": [] },
+      "station": { "density": "compact", "columnPreset": "trader", "filterPreset": "industry", "hiddenPanels": [] },
+      "industry": { "density": "compact", "columnPreset": "trader", "filterPreset": "industry", "hiddenPanels": [] },
+      "demand": { "density": "inherit", "columnPreset": "auto", "filterPreset": "manual", "hiddenPanels": [] }
+    },
+    "hiddenPanels": {
+      "advancedFilters": false,
+      "stationAiAssistant": false,
+      "helpButtons": false,
+      "quickActions": false,
+      "statusBar": false,
+      "tabActionBars": false
+    }
+  },
+  "scanParams": {
+    "include_structures": true,
+    "min_margin": 8,
+    "min_daily_volume": 3,
+    "avg_price_period": 30,
+    "max_dos": 45
+  },
+  "privacy": {
+    "includesPrivateFields": false,
+    "excluded": ["ESI tokens", "session cookies", "wallet history", "orders/assets", "journal trades", "private local database", "webhook keys"]
+  }
+}

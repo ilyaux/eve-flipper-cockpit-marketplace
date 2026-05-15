@@ -1,0 +1,52 @@
+{
+  "kind": "eve-flipper-workspace",
+  "version": 1,
+  "exportedAt": "2026-05-16T00:00:00Z",
+  "app": "eve-flipper",
+  "cockpit": {
+    "version": 1,
+    "name": "Nullsec Import Setup",
+    "density": "compact",
+    "startupTab": "region",
+    "layoutLocked": false,
+    "adaptiveEnabled": true,
+    "contextHintsEnabled": true,
+    "dismissedAdaptiveSuggestions": [],
+    "favoriteTemplates": ["template-null-import"],
+    "roleBindings": {},
+    "mainTabOrder": ["region", "route", "radius", "station", "contracts", "industry", "demand"],
+    "hiddenMainTabs": ["demand"],
+    "quickActions": ["watchlist", "history", "itemIntel", "missionControl", "ledger", "dotlan", "commandPalette"],
+    "tabLayouts": {
+      "radius": { "density": "inherit", "columnPreset": "auto", "filterPreset": "manual", "hiddenPanels": [] },
+      "region": { "density": "dense", "columnPreset": "hauling", "filterPreset": "hauling", "hiddenPanels": [] },
+      "contracts": { "density": "inherit", "columnPreset": "auto", "filterPreset": "manual", "hiddenPanels": [] },
+      "route": { "density": "dense", "columnPreset": "hauling", "filterPreset": "hauling", "hiddenPanels": [] },
+      "station": { "density": "inherit", "columnPreset": "auto", "filterPreset": "manual", "hiddenPanels": [] },
+      "industry": { "density": "inherit", "columnPreset": "auto", "filterPreset": "manual", "hiddenPanels": [] },
+      "demand": { "density": "inherit", "columnPreset": "auto", "filterPreset": "manual", "hiddenPanels": [] }
+    },
+    "hiddenPanels": {
+      "advancedFilters": false,
+      "stationAiAssistant": true,
+      "helpButtons": false,
+      "quickActions": false,
+      "statusBar": false,
+      "tabActionBars": false
+    }
+  },
+  "scanParams": {
+    "sell_order_mode": true,
+    "cargo_capacity": 50000,
+    "route_cargo_capacity": 50000,
+    "route_mode": "balanced",
+    "min_margin": 10,
+    "route_min_isk_per_jump": 1000000,
+    "shipping_cost_per_m3_jump": 0,
+    "regional_diagnostic_mode": true
+  },
+  "privacy": {
+    "includesPrivateFields": false,
+    "excluded": ["ESI tokens", "session cookies", "wallet history", "orders/assets", "journal trades", "private local database", "webhook keys"]
+  }
+}

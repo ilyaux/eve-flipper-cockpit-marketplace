@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/ilyaux/eve-flipper-cockpit-marketplace/main/schemas/cockpit-marketplace.schema.json",
+  "title": "Eve Flipper Cockpit Marketplace Catalog",
+  "type": "object",
+  "required": ["kind", "version", "updatedAt", "entries"],
+  "properties": {
+    "kind": { "const": "eve-flipper-cockpit-marketplace" },
+    "version": { "const": 1 },
+    "updatedAt": { "type": "string" },
+    "entries": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/entry" }
+    }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": ["id", "name", "author", "description", "tags", "rating", "layoutUrl"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{2,80}$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "author": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string", "maxLength": 32 },
+          "maxItems": 12
+        },
+        "rating": { "type": "number", "minimum": 0, "maximum": 5 },
+        "downloads": { "type": "integer", "minimum": 0 },
+        "verified": { "type": "boolean" },
+        "featured": { "type": "boolean" },
+        "updatedAt": { "type": "string" },
+        "layoutUrl": { "type": "string" },
+        "sourceUrl": { "type": "string" },
+        "minAppVersion": { "type": "string" }
+      }
+    }
+  }
+}

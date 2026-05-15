@@ -1,0 +1,68 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ilyaux/eve-flipper-cockpit-marketplace/main/schemas/cockpit-marketplace.schema.json",
+  "kind": "eve-flipper-cockpit-marketplace",
+  "version": 1,
+  "updatedAt": "2026-05-16T00:00:00Z",
+  "entries": [
+    {
+      "id": "jita-scalper-setup",
+      "name": "Jita Scalper Setup",
+      "author": "Eve Flipper",
+      "description": "Dense station trading cockpit for fast Jita margin checks, Item Intel, Ledger and Mission Control.",
+      "tags": ["station", "jita", "scalping"],
+      "rating": 4.8,
+      "downloads": 0,
+      "verified": true,
+      "featured": true,
+      "updatedAt": "2026-05-16T00:00:00Z",
+      "layoutUrl": "https://raw.githubusercontent.com/ilyaux/eve-flipper-cockpit-marketplace/main/layouts/jita-scalper-setup.json",
+      "sourceUrl": "https://github.com/ilyaux/eve-flipper-cockpit-marketplace/blob/main/layouts/jita-scalper-setup.json",
+      "minAppVersion": "1.6.4"
+    },
+    {
+      "id": "nullsec-import-setup",
+      "name": "Nullsec Import Setup",
+      "author": "Eve Flipper",
+      "description": "Regional hauling workspace for Jita to nullsec import checks, sell-order revenue and DOTLAN/route risk.",
+      "tags": ["regional", "hauling", "nullsec"],
+      "rating": 4.7,
+      "downloads": 0,
+      "verified": true,
+      "featured": true,
+      "updatedAt": "2026-05-16T00:00:00Z",
+      "layoutUrl": "https://raw.githubusercontent.com/ilyaux/eve-flipper-cockpit-marketplace/main/layouts/nullsec-import-setup.json",
+      "sourceUrl": "https://github.com/ilyaux/eve-flipper-cockpit-marketplace/blob/main/layouts/nullsec-import-setup.json",
+      "minAppVersion": "1.6.4"
+    },
+    {
+      "id": "industry-reaction-builder",
+      "name": "Industry Reaction Builder",
+      "author": "Eve Flipper",
+      "description": "Industry-first workspace for build/buy, reaction chains, material coverage and structure-aware planning.",
+      "tags": ["industry", "reaction", "builder"],
+      "rating": 4.6,
+      "downloads": 0,
+      "verified": true,
+      "featured": false,
+      "updatedAt": "2026-05-16T00:00:00Z",
+      "layoutUrl": "https://raw.githubusercontent.com/ilyaux/eve-flipper-cockpit-marketplace/main/layouts/industry-reaction-builder.json",
+      "sourceUrl": "https://github.com/ilyaux/eve-flipper-cockpit-marketplace/blob/main/layouts/industry-reaction-builder.json",
+      "minAppVersion": "1.6.4"
+    },
+    {
+      "id": "ledger-auditor-setup",
+      "name": "Ledger Auditor Setup",
+      "author": "Eve Flipper",
+      "description": "Accounting workspace for capital curve, wallet archive coverage, journal categories and tax profile checks.",
+      "tags": ["ledger", "accounting", "audit"],
+      "rating": 4.5,
+      "downloads": 0,
+      "verified": true,
+      "featured": false,
+      "updatedAt": "2026-05-16T00:00:00Z",
+      "layoutUrl": "https://raw.githubusercontent.com/ilyaux/eve-flipper-cockpit-marketplace/main/layouts/ledger-auditor-setup.json",
+      "sourceUrl": "https://github.com/ilyaux/eve-flipper-cockpit-marketplace/blob/main/layouts/ledger-auditor-setup.json",
+      "minAppVersion": "1.6.4"
+    }
+  ]
+}
